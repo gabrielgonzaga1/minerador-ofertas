@@ -1,0 +1,1013 @@
+{
+  "data": "2026-12-08",
+  "gerado_em": "2026-12-08T19:41:45.306561+00:00",
+  "total_coletado": 157,
+  "total_validadas": 3,
+  "total_rejeitadas": 2,
+  "ofertas": [
+    {
+      "oferta": "Método Emagrecer Leve",
+      "dominio": "emagrecerleve.com.br",
+      "nota": 95,
+      "pontuacao": [
+        {
+          "criterio": "Anúncios ativos",
+          "valor": "55",
+          "faixa": "50–9999",
+          "pontos": 35
+        },
+        {
+          "criterio": "Dias no ar (mais antigo)",
+          "valor": "90 dias",
+          "faixa": "61–9999",
+          "pontos": 30
+        },
+        {
+          "criterio": "Criativos novos (7 dias)",
+          "valor": "19",
+          "faixa": "6–9999",
+          "pontos": 20
+        },
+        {
+          "criterio": "Uso de vídeo",
+          "valor": "0.51 do total",
+          "faixa": "0.3–0.7",
+          "pontos": 10
+        }
+      ],
+      "n_anuncios": 55,
+      "dias_no_ar": 90,
+      "criativos_novos_7d": 19,
+      "pct_video": 51,
+      "link_loja": "https://emagrecerleve.com.br/produto",
+      "link_biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=emagrecer",
+      "criativos": [
+        {
+          "ad_id": "8987919948",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6082402479",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "5209292950",
+          "inicio": "2026-12-06",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9727025388",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8820482259",
+          "inicio": "2026-12-06",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2121283815",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "11973771",
+          "inicio": "2026-12-06",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4373705216",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6970655178",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1075789421",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8633232086",
+          "inicio": "2026-12-06",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6398295469",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2321850160",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "7879949712",
+          "inicio": "2026-12-04",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8986932488",
+          "inicio": "2026-12-04",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "846175516",
+          "inicio": "2026-12-04",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6371634105",
+          "inicio": "2026-12-04",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2053900475",
+          "inicio": "2026-12-04",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9803897520",
+          "inicio": "2026-12-04",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8830145351",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4884001714",
+          "inicio": "2026-10-29",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8176163566",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9459086354",
+          "inicio": "2026-10-29",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6214282910",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3713893110",
+          "inicio": "2026-10-29",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "5226938589",
+          "inicio": "2026-10-29",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1911506997",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "7707284987",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "7273471319",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2207092917",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8135863236",
+          "inicio": "2026-10-29",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2020483998",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9814577773",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6137747415",
+          "inicio": "2026-10-29",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4736960334",
+          "inicio": "2026-10-29",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "58581436",
+          "inicio": "2026-10-29",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3063245972",
+          "inicio": "2026-10-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3420838212",
+          "inicio": "2026-10-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "499256194",
+          "inicio": "2026-10-09",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4158901011",
+          "inicio": "2026-10-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3106450202",
+          "inicio": "2026-10-09",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4839543925",
+          "inicio": "2026-10-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8729612306",
+          "inicio": "2026-10-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "5583655003",
+          "inicio": "2026-10-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "7050845885",
+          "inicio": "2026-10-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4923106576",
+          "inicio": "2026-09-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "5847248099",
+          "inicio": "2026-09-09",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4949026694",
+          "inicio": "2026-09-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9452263617",
+          "inicio": "2026-09-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9082113776",
+          "inicio": "2026-09-09",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1517888302",
+          "inicio": "2026-09-09",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "7850257430",
+          "inicio": "2026-09-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1418198898",
+          "inicio": "2026-09-09",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "276221361",
+          "inicio": "2026-09-09",
+          "midia": "video",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6990935953",
+          "inicio": "2026-09-09",
+          "midia": "image",
+          "texto": "Oferta Método Emagrecer Leve — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        }
+      ],
+      "posicao": 1
+    },
+    {
+      "oferta": "Kit Organizador Pro",
+      "dominio": "lojaorganizadora.com.br",
+      "nota": 87,
+      "pontuacao": [
+        {
+          "criterio": "Anúncios ativos",
+          "valor": "42",
+          "faixa": "30–49",
+          "pontos": 25
+        },
+        {
+          "criterio": "Dias no ar (mais antigo)",
+          "valor": "45 dias",
+          "faixa": "31–60",
+          "pontos": 27
+        },
+        {
+          "criterio": "Criativos novos (7 dias)",
+          "valor": "27",
+          "faixa": "6–9999",
+          "pontos": 20
+        },
+        {
+          "criterio": "Uso de vídeo",
+          "valor": "0.71 do total",
+          "faixa": "0.71–1.0",
+          "pontos": 15
+        }
+      ],
+      "n_anuncios": 42,
+      "dias_no_ar": 45,
+      "criativos_novos_7d": 27,
+      "pct_video": 71,
+      "link_loja": "https://lojaorganizadora.com.br/produto",
+      "link_biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=organizador",
+      "criativos": [
+        {
+          "ad_id": "9070504064",
+          "inicio": "2026-12-07",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "5001308560",
+          "inicio": "2026-12-07",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9400131056",
+          "inicio": "2026-12-07",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9562879697",
+          "inicio": "2026-12-07",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6657448314",
+          "inicio": "2026-12-07",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "812848773",
+          "inicio": "2026-12-07",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8019634265",
+          "inicio": "2026-12-07",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3838912325",
+          "inicio": "2026-12-07",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6264886580",
+          "inicio": "2026-12-07",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9191932139",
+          "inicio": "2026-12-07",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6795237837",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1703321646",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9652320628",
+          "inicio": "2026-12-06",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9585446903",
+          "inicio": "2026-12-06",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1639679836",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9683630231",
+          "inicio": "2026-12-06",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2071972054",
+          "inicio": "2026-12-05",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6754256187",
+          "inicio": "2026-12-05",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1019756001",
+          "inicio": "2026-12-05",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9636910625",
+          "inicio": "2026-12-05",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3355944378",
+          "inicio": "2026-12-05",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2472207362",
+          "inicio": "2026-12-05",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2378343555",
+          "inicio": "2026-12-05",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2134961075",
+          "inicio": "2026-12-05",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "7444413659",
+          "inicio": "2026-12-05",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "5300435705",
+          "inicio": "2026-12-05",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2810303026",
+          "inicio": "2026-12-05",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8187983033",
+          "inicio": "2026-11-18",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8460781052",
+          "inicio": "2026-11-18",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2786085274",
+          "inicio": "2026-11-18",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4002780156",
+          "inicio": "2026-11-18",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2157298014",
+          "inicio": "2026-11-18",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2148073226",
+          "inicio": "2026-11-18",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8353870307",
+          "inicio": "2026-11-18",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6363613503",
+          "inicio": "2026-11-18",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9635325560",
+          "inicio": "2026-11-18",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3096279657",
+          "inicio": "2026-11-08",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6654576267",
+          "inicio": "2026-11-08",
+          "midia": "image",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9930288018",
+          "inicio": "2026-10-24",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9832745471",
+          "inicio": "2026-10-24",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6027646402",
+          "inicio": "2026-10-24",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9698725932",
+          "inicio": "2026-10-24",
+          "midia": "video",
+          "texto": "Oferta Kit Organizador Pro — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        }
+      ],
+      "posicao": 2
+    },
+    {
+      "oferta": "Caixa de Som Blast",
+      "dominio": "somblast.shop",
+      "nota": 56,
+      "pontuacao": [
+        {
+          "criterio": "Anúncios ativos",
+          "valor": "27",
+          "faixa": "20–29",
+          "pontos": 15
+        },
+        {
+          "criterio": "Dias no ar (mais antigo)",
+          "valor": "21 dias",
+          "faixa": "21–30",
+          "pontos": 22
+        },
+        {
+          "criterio": "Criativos novos (7 dias)",
+          "valor": "4",
+          "faixa": "3–5",
+          "pontos": 14
+        },
+        {
+          "criterio": "Uso de vídeo",
+          "valor": "0.22 do total",
+          "faixa": "0.01–0.29",
+          "pontos": 5
+        }
+      ],
+      "n_anuncios": 27,
+      "dias_no_ar": 21,
+      "criativos_novos_7d": 4,
+      "pct_video": 22,
+      "link_loja": "https://somblast.shop/produto",
+      "link_biblioteca": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR&q=caixa de som",
+      "criativos": [
+        {
+          "ad_id": "2702706787",
+          "inicio": "2026-12-03",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1029157599",
+          "inicio": "2026-12-03",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2818330221",
+          "inicio": "2026-12-03",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1641868192",
+          "inicio": "2026-12-03",
+          "midia": "video",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2273272884",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "5875547972",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8122763377",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4071787283",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "4965904959",
+          "inicio": "2026-11-23",
+          "midia": "video",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9605311289",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8358534381",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "6066149620",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1395495247",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "733698620",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3964097038",
+          "inicio": "2026-11-23",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3232313078",
+          "inicio": "2026-11-20",
+          "midia": "video",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8105899137",
+          "inicio": "2026-11-20",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2503894238",
+          "inicio": "2026-11-20",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "957844540",
+          "inicio": "2026-11-20",
+          "midia": "video",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "7958331470",
+          "inicio": "2026-11-20",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "2864477246",
+          "inicio": "2026-11-20",
+          "midia": "video",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1422022668",
+          "inicio": "2026-11-20",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "9426411053",
+          "inicio": "2026-11-20",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "5716958857",
+          "inicio": "2026-11-17",
+          "midia": "video",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "1648666782",
+          "inicio": "2026-11-17",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "3412330224",
+          "inicio": "2026-11-17",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        },
+        {
+          "ad_id": "8691445866",
+          "inicio": "2026-11-17",
+          "midia": "image",
+          "texto": "Oferta Caixa de Som Blast — garanta o seu com frete grátis e pague no pix.",
+          "link": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=BR"
+        }
+      ],
+      "posicao": 3
+    }
+  ],
+  "rejeitadas": [
+    {
+      "oferta": "Fritadeira Turbo X",
+      "dominio": "turbox.shop",
+      "n_anuncios": 8,
+      "dias_no_ar": 30,
+      "motivo": "só 8 anúncios ativos (mín. 20)"
+    },
+    {
+      "oferta": "Tênis Runner Max",
+      "dominio": "runnermax.com.br",
+      "n_anuncios": 25,
+      "dias_no_ar": 5,
+      "motivo": "mais antigo há 5 dias (mín. 14)"
+    }
+  ]
+}
