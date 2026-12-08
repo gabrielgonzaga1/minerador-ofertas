@@ -184,6 +184,10 @@ def main() -> None:
 
     settings = load_json(ROOT / "config" / "settings.json")
     raw = load_json(Path(args.input), [])
+    if not raw:
+        print("ERRO: arquivo de coleta vazio — abortando sem sobrescrever latest.json/history.json.")
+        import sys
+        sys.exit(2)
     today = date.fromisoformat(args.date) if args.date else datetime.now(timezone.utc).date()
     ranked, rejected = build_ranked(raw, settings, today, check_destination=not args.no_check)
 
