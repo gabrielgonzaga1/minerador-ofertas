@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minerador de Ofertas — Biblioteca de Anúncios (BR)</title>
+<style>
+  :root{--bg:#0f172a;--card:#1e293b;--text:#f1f5f9;--muted:#94a3b8;--acc:#22c55e;--warn:#f59e0b}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+  header{padding:24px 20px 8px;max-width:1100px;margin:auto}
+  h1{margin:0 0 4px;font-size:26px} p.sub{color:var(--muted);margin:4px 0 16px}
+  .stats{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}
+  .stat{background:var(--card);border-radius:12px;padding:12px 16px;min-width:140px}
+  .stat b{font-size:22px;display:block}.stat span{color:var(--muted);font-size:13px}
+  main{max-width:1100px;margin:auto;padding:0 20px 40px}
+  .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+  input,select,button{padding:10px 12px;border-radius:10px;border:1px solid #334155;background:#0b1220;color:var(--text);font-size:14px}
+  button{cursor:pointer;background:var(--acc);color:#052e12;border:none;font-weight:700}
+  button.ghost{background:transparent;border:1px solid #334155;color:var(--text)}
+  table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
+  th,td{padding:12px;text-align:left;border-bottom:1px solid #334155;vertical-align:top;font-size:14px}
+  th{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+  .score{font-size:20px;font-weight:800}.badge{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:700}
+  .new{background:#14532d;color:#bbf7d0}.gone{background:#7f1d1d;color:#fecaca}
+  a{color:#60a5fa}.muted{color:var(--muted);font-size:13px}
+  details{margin-top:6px} summary{cursor:pointer;color:#60a5fa;font-size:13px}
+  .breakdown{font-size:13px;color:var(--muted);line-height:1.7}
+  .criativo{border-top:1px dashed #334155;padding:8px 0;font-size:13px}
+  @media(max-width:700px){table,thead,tbody,tr,td{display:block}thead{display:none}td{border:none;padding:6px 12px}tr{border-bottom:1px solid #334155;padding:8px 0}}
+</style>
+</head>
+<body>
+<header>
+  <h1>🏆 Minerador de Ofertas Validadas</h1>
+  <p class="sub">Fonte: Biblioteca de Anúncios da Meta · Brasil · ativos · filtros: ≥ 20 anúncios e ≥ 14 dias no ar, com destino funcional.</p>
+  <div class="stats" id="stats"></div>
+  <p class="muted" id="meta"></p>
+</header>
+<main>
+  <div class="toolbar">
+    <input id="q" placeholder="Buscar oferta ou domínio…" oninput="render()">
+    <select id="filtro" onchange="render()">
+      <option value="todas">Todas</option>
+      <option value="novas">🆕 Novas hoje</option>
+      <option value="video">📹 Com vídeo</option>
+    </select>
+    <button onclick="exportCSV()">⬇ Exportar CSV</button>
+    <button class="ghost" onclick="location.reload()">↻ Atualizar</button>
+  </div>
+  <div id="sumidas"></div>
+  <table><thead><tr><th>#</th><th>Oferta</th><th>Nota</th><th>Anúncios</th><th>Dias no ar</th><th>Links</th></tr></thead>
+  <tbody id="rows"></tbody></table>
+  <p class="muted" style="margin-top:16px">Nota = anúncios (35) + dias no ar (30) + criativos novos em 7 dias (20) + vídeo (15). Clique em “ver criativos” para ver os anúncios do grupo e o motivo de cada ponto.</p>
+</main>
+<script>
+let DATA=null;
+async function load(){
+  // 1) tenta o arquivo gerado pelo pipeline; 2) cai para o exemplo embutido no repo
+  for (const u of ['../data/latest.json','data/latest.json','latest.json']){
+    try{ const r=await fetch(u); if(r.ok){ DATA=await r.json(); break; } }catch(e){}
+  }
+  if(!DATA){ document.getElementById('rows').innerHTML='<tr><td colspan="6">Nenhum dado ainda. Rode <code>python scraper/run.py --sample</code> para gerar uma amostra.</td></tr>'; return; }
+  render();
+}
+function render(){
+  const q=(document.getElementById('q').value||'').toLowerCase();
+  const f=document.getElementById('filtro').value;
+  const novas=new Set((DATA.novas||[]));
+  document.getElementById('stats').innerHTML=
+    `<div class="stat"><b>${DATA.total_validadas}</b><span>ofertas validadas</span></div>`+
+    `<div class="stat"><b>${DATA.total_coletado||'—'}</b><span>anúncios coletados</span></div>`+
+    `<div class="stat"><b>${(DATA.novas||[]).length}</b><span>novas hoje</span></div>`+
+    `<div class="stat"><b>${(DATA.sumiram||[]).length}</b><span>sumiram</span></div>`;
+  document.getElementById('meta').textContent=`Última atualização: ${DATA.data} · gerado em ${DATA.gerado_em||''}`;
+  document.getElementById('sumidas').innerHTML=(DATA.sumiram||[]).length?
+    `<p>⚠️ Sumiram hoje (pararam de rodar): ${(DATA.sumiram||[]).map(s=>`<span class="badge gone">${s}</span>`).join(' ')}</p>`:'';
+  let list=DATA.ofertas.filter(o=>(o.oferta+' '+o.dominio).toLowerCase().includes(q));
+  if(f==='novas') list=list.filter(o=>novas.has(o.oferta+'|'+o.dominio));
+  if(f==='video') list=list.filter(o=>o.pct_video>0);
+  document.getElementById('rows').innerHTML=list.map(o=>`
+    <tr>
+      <td>${o.posicao}</td>
+      <td><b>${o.oferta}</b> ${novas.has(o.oferta+'|'+o.dominio)?'<span class="badge new">🆕 nova</span>':''}<br><span class="muted">${o.dominio}</span>
+        <details><summary>ver criativos (${o.n_anuncios}) + motivo da nota</summary>
+          <div class="breakdown">${o.pontuacao.map(p=>`${p.criterio}: <b>${p.valor}</b> → ${p.pontos} pts`).join('<br>')}</div>
+          ${(o.criativos||[]).slice(0,8).map(c=>`<div class="criativo"><b>${c.inicio||'?'} · ${c.midia}</b> — ${c.texto||''}<br><a href="${c.link}" target="_blank" rel="noopener">ver na biblioteca ↗</a></div>`).join('')}
+        </details></td>
+      <td><span class="score">${o.nota}</span><span class="muted">/100</span></td>
+      <td>${o.n_anuncios}<br><span class="muted">${o.criativos_novos_7d} novos em 7d</span></td>
+      <td>${o.dias_no_ar} dias<br><span class="muted">${o.pct_video}% vídeo</span></td>
+      <td><a href="${o.link_loja}" target="_blank" rel="noopener">🛒 loja ↗</a><br><a href="${o.link_biblioteca}" target="_blank" rel="noopener">📚 biblioteca ↗</a></td>
+    </tr>`).join('') || '<tr><td colspan="6">Nada encontrado com esse filtro.</td></tr>';
+}
+function exportCSV(){
+  if(!DATA) return;
+  const head=['posicao','oferta','nota','n_anuncios','dias_no_ar','criativos_novos_7d','pct_video','dominio','link_loja','link_biblioteca'];
+  const rows=DATA.ofertas.map(o=>head.map(h=>`"${String(o[h]??'').replace(/"/g,'""')}"`).join(','));
+  const blob=new Blob([[head.join(','),...rows].join('\n')],{type:'text/csv;charset=utf-8'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download=`ofertas-${DATA.data}.csv`; a.click();
+}
+load();
+</script>
+</body>
+</html>
