@@ -1,7 +1,7 @@
 {
   "data": "2026-12-16",
-  "gerado_em": "2026-12-16T07:42:25.822727+00:00",
-  "total_coletado": 1675,
+  "gerado_em": "2026-12-17T00:31:52.509999+00:00",
+  "total_coletado": 1680,
   "total_validadas": 0,
   "total_rejeitadas": 2,
   "ofertas": [],
@@ -16,7 +16,7 @@
     {
       "oferta": "(sem nome)",
       "dominio": "(sem link)",
-      "n_anuncios": 214,
+      "n_anuncios": 219,
       "dias_no_ar": 1476,
       "motivo": "destino inválido: sem link de destino"
     }
