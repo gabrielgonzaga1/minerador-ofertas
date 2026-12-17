@@ -1,7 +1,7 @@
 {
-  "data": "2026-12-16",
-  "gerado_em": "2026-12-17T00:31:52.509999+00:00",
-  "total_coletado": 1680,
+  "data": "2026-12-17",
+  "gerado_em": "2026-12-17T21:21:14.673682+00:00",
+  "total_coletado": 1682,
   "total_validadas": 0,
   "total_rejeitadas": 2,
   "ofertas": [],
@@ -9,15 +9,15 @@
     {
       "oferta": "​",
       "dominio": "(sem link)",
-      "n_anuncios": 1461,
-      "dias_no_ar": 1476,
+      "n_anuncios": 1463,
+      "dias_no_ar": 1477,
       "motivo": "destino inválido: sem link de destino"
     },
     {
       "oferta": "(sem nome)",
       "dominio": "(sem link)",
       "n_anuncios": 219,
-      "dias_no_ar": 1476,
+      "dias_no_ar": 1477,
       "motivo": "destino inválido: sem link de destino"
     }
   ]
